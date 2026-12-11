@@ -8,7 +8,7 @@
 	},
 	"id": "luan.platformer-ghosts",
 	"name": "Platformer Best Ghost",
-	"version": "6.1.0",
+	"version": "6.1.0-beta",
 	"developer": "Luan",
 	"description": "Mostra o melhor fantasma de cada fase Platformer com os ícones e modos usados na conclusão."
 }
