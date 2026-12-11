@@ -1,0 +1,14 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "luan.platformer-ghosts",
+	"name": "Platformer Best Ghost",
+	"version": "1.0.0",
+	"developer": "Luan",
+	"description": "Mostra o melhor fantasma de cada fase Platformer com os ícones e modos usados na conclusão."
+}
